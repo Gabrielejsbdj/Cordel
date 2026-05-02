@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Sriracha&display=swap');
+
+:root{
+  --fonte1: 'Passion One', cursive;
+  --fonte2: 'Sriracha', cursive;
+  --fonte3: Verdana, sans-serif;
+}
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+.body{
+  min-height: 100vh;
+  background: darkgray;
+}
+
+.container{
+  background: black;
+  color: white;
+  text-align: center;
+}
+
+.container h1{
+  font-family: var(--fonte2);
+  padding-top: 20px;
+  text-transform: uppercase;
+  font-variant: small-caps;
+}
+
+.container p{
+  padding-bottom: 30px;
+}
+
+.milto{
+  text-decoration: none;
+  color: white;
+}
+
+.milto:hover{
+  text-decoration: underline;
+}
+
+section{
+  padding-bottom: 1vh;
+  line-height: 2rem;
+  font-weight: bold;
+  padding-top: 5vh;
+  font-family: var(--fonte2);
+  font-weight: 200;
+}
+
+section.normal{
+  background: white;
+ color: black;
+}
+
+section.imagem{
+  background: rgb(51,51,51);
+  color: white;
+  box-shadow: inset 6px 6px 13px 0px rgb(0, 0, 0, 0.473);
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+section#img1{
+  background-image: url(joaninha.jpg);
+  background-position: right, center ;
+}
+
+section#img2{
+  background: url(livro.jpg);
+  background-attachment: fixed;
+}
+section.imagem > p{
+  background: rgb(0, 0, 0 ,0.514);
+  text-shadow: 2px 2px 0px black;
+  width: 200px;
+}
